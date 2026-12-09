@@ -31,7 +31,7 @@
   <header class="apphead"><div class="row1"><div><h2>费用清单</h2><div class="sub">报账记录 · 本地保存，不联网</div></div><span class="pill">13 条</span></div></header>
   <div class="notice">样式确认版 · 演示假数据（非你的真实账目）</div>
   <div class="balance-hero"><span>当前余额</span><b>1,660.2 元</b><small>2026 年 12 月 · 收入 3,000 · 支出 1,339.8 · 共 13 笔</small></div>
-  <div class="listhead"><strong id="lt">出账明细</strong><span>最新更新在最上 ↑</span></div>
+  <div class="listhead"><strong id="lt">出账明细</strong><span>按日期 · 最新在最上 ↑</span></div>
   <div class="list" id="list"></div>
   <nav class="bottomnav">
     <button class="navbtn active" data-tab="out">出账</button>
@@ -41,8 +41,8 @@
   </nav>
 </div>
 <script>
-var OUT=[["晚饭",427,"已开票","2 分钟前"],["中饭",108,"未开票","今天 12:30"],["饮料",45,"未开票","今天 10:05"],["鼠标+鼠标垫",39.8,"未开票","昨天 18:20"],["午饭",91,"未开票","昨天 12:10"]];
-var IN=[["备用金",2000,"","今天 09:12"],["备用金",1000,"","12-03 08:00"]];
+var OUT=[["晚饭",427,"已开票","12-08"],["中饭",108,"未开票","12-08"],["饮料",45,"未开票","12-08"],["鼠标+鼠标垫",39.8,"未开票","12-07"],["午饭",91,"未开票","12-07"]];
+var IN=[["备用金",2000,"","12-08"],["备用金",1000,"","12-03"]];
 function render(tab){var d=tab==='in'?IN:OUT;var sign=tab==='in'?'+ ':'- ';var cls=tab==='in'?'plus':'minus';
   document.getElementById('lt').textContent=tab==='in'?'入账明细':'出账明细';
   document.getElementById('list').innerHTML=d.map(function(x){var inv='';if(x[2]){inv='<span class="inv '+(x[2]==='已开票'?'':'no')+'">'+x[2]+'</span>';}
